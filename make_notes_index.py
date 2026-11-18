@@ -42,6 +42,8 @@ def add_table(facts, tbl, ch_title):
     cols = [clean(c) for c in (tbl.get("columns") or [])]
     rows = []
     for row in tbl.get("rows", []):
+        if isinstance(row, dict):
+            continue  # band/section rows ({"band": ..., "color": ...}) are layout, not data
         cells = [clean(c) for c in row]
         if cells and cells[0]:
             rows.append(cells)
