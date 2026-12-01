@@ -62,12 +62,12 @@ PART = 100  # must match add_telegram.py
 EXPORT_DIR = os.path.expanduser("~/workspace/user/files")
 
 EXPORT_GROUPS = [
-    (599, "result_0_b08e.json", "Accounts Exam 1", "LDCE", "telegram_g1.json"),
-    (600, "result__1__0_qol3.json", "Accounts Exam 2", "Departmental", "telegram_g2.json"),
-    (601, "result__2__0_8k7o.json", "Accounts Exam 3", "Quizee", "telegram_g3.json"),
+    (607, "result_0_b08e.json", "Accounts Exam 1", "LDCE", "telegram_g1.json"),
+    (608, "result__1__0_qol3.json", "Accounts Exam 2", "Departmental", "telegram_g2.json"),
+    (609, "result__2__0_8k7o.json", "Accounts Exam 3", "Quizee", "telegram_g3.json"),
 ]
 BANK_GROUPS = [
-    (602, "telegram_g4.json", "Accounts Exam 4"),
+    (610, "telegram_g4.json", "Accounts Exam 4"),
 ]
 LETTER_SET = {"a", "b", "c", "d", "e"}
 

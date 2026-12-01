@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge the app's Telegram-group question sets (21,208 Q) into the bot bank
-as an 8th subject "Telegram Quizzes" (chapters 599-602).
+as an 8th subject "Telegram Quizzes" (chapters 607-610).
 
 Run AFTER split_bank.py whenever the bank is regenerated:
     python3 split_bank.py && python3 add_telegram.py
@@ -37,10 +37,10 @@ SRC = os.path.join(HERE, "bank-src")
 PART = 100
 
 GROUPS = [
-    (599, "telegram_g1.json", "Accounts Exam 1", 6582),
-    (600, "telegram_g2.json", "Accounts Exam 2", 9034),
-    (601, "telegram_g3.json", "Accounts Exam 3", 5027),
-    (602, "telegram_g4.json", "Accounts Exam 4", 565),
+    (607, "telegram_g1.json", "Accounts Exam 1", 6582),
+    (608, "telegram_g2.json", "Accounts Exam 2", 9034),
+    (609, "telegram_g3.json", "Accounts Exam 3", 5027),
+    (610, "telegram_g4.json", "Accounts Exam 4", 565),
 ]
 
 

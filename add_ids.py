@@ -7,10 +7,10 @@ add_explanations.py — order between the two add_* scripts does not matter):
         && python3 add_explanations.py
 
 ID rules (the ID never changes for a given question version):
-  - Main bank (chapters 0-598): the app's own qidOf content hash
+  - Main bank (chapters 0-606): the app's own qidOf content hash
     (QuestionRepository.qidOf with chapKey "ch<ci>") — the same ID the
     app and explanations.json use.
-  - Telegram chapters (599-602): the source set's own id (TG_Q....)
+  - Telegram chapters (607-610): the source set's own id (TG_Q....)
     taken from bank-src/telegram_g*.json by position.
 Parts are the ONLY files changed; sources are never touched.
 """
@@ -26,8 +26,8 @@ from add_explanations import qid_of  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANK = os.path.join(HERE, "bank")
 SRC = os.path.join(HERE, "bank-src")
-TG = {599: "telegram_g1.json", 600: "telegram_g2.json",
-      601: "telegram_g3.json", 602: "telegram_g4.json"}
+TG = {607: "telegram_g1.json", 608: "telegram_g2.json",
+      609: "telegram_g3.json", 610: "telegram_g4.json"}
 
 
 def main():

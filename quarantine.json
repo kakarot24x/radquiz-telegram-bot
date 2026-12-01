@@ -2093,105 +2093,133 @@
   "q": "Which one of the following statements relating to the reporting and monitoring o"
  },
  {
-  "ci": 599,
+  "ci": 600,
+  "qi": 90,
+  "id": "q1tmztl2w0jz",
+  "why": "duplicate-after-truncation",
+  "q": "What is ‘Minima and Maxima’ for the purpose of stock depot working of Indian Rai"
+ },
+ {
+  "ci": 601,
+  "qi": 100,
+  "id": "q2018vb6dyyi",
+  "why": "duplicate-after-truncation",
+  "q": "Choose the correct statement with reference to fare structure of Amrit Bharat tr"
+ },
+ {
+  "ci": 602,
+  "qi": 75,
+  "id": "q31ru5emol2",
+  "why": "duplicate-options",
+  "q": "Consider the following statements: 1) The closing balance under the Workshop Man"
+ },
+ {
+  "ci": 602,
+  "qi": 164,
+  "id": "q2fx8xo1stdg",
+  "why": "duplicate-after-truncation",
+  "q": "Which of the following options is correct with reference to the head “Balance sh"
+ },
+ {
+  "ci": 607,
   "qi": 824,
   "id": "TG_Q1143",
   "why": "duplicate-options",
   "q": "Taxes that are levied on any Intra-State purchase are? A. IGST B. CGST and SGST "
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 2023,
   "id": "TG_Q2497",
   "why": "duplicate-options",
   "q": "NTKM stands for _________________________"
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 2174,
   "id": "TG_Q2679",
   "why": "duplicate-options",
   "q": "Journalise: cheque received back for cancellation and no further payment is due"
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 4216,
   "id": "TG_Q5178",
   "why": "duplicate-options",
   "q": "IR expenditure on Policy formulation, Direction, Research and Other Miscellaneou"
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 4224,
   "id": "TG_Q5192",
   "why": "duplicate-options",
   "q": "Important Ratio worked out to guage the financial health of Zonal Railways and I"
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 4225,
   "id": "TG_Q5194",
   "why": "duplicate-options",
   "q": "Grants will be allotted through Budget Orders, after (A) Submission of Demands f"
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 4226,
   "id": "TG_Q5203",
   "why": "duplicate-options",
   "q": "As per Art 113 of Constitution of India, Budget estimates are presented to Parli"
  },
  {
-  "ci": 599,
+  "ci": 607,
   "qi": 4239,
   "id": "TG_Q5231",
   "why": "duplicate-options",
   "q": "Appropriation Accounts compare the Actual expenditure with the grants (A) Voted "
  },
  {
-  "ci": 600,
+  "ci": 608,
   "qi": 37,
   "id": "TG2_Q0040",
   "why": "duplicate-options",
   "q": "E-Recon web is used to carry out which of the following transactions? i. Intra r"
  },
  {
-  "ci": 600,
+  "ci": 608,
   "qi": 169,
   "id": "TG2_Q0201",
   "why": "duplicate-options",
   "q": "The injury which incapacitates a workman for all the work he/she was capable of "
  },
  {
-  "ci": 600,
+  "ci": 608,
   "qi": 320,
   "id": "TG2_Q0392",
   "why": "duplicate-options",
   "q": "With the merger of Railway Budget with the General Budget, the Demands for Grant"
  },
  {
-  "ci": 600,
+  "ci": 608,
   "qi": 610,
   "id": "TG2_Q0724",
   "why": "duplicate-options",
   "q": "Whenever the Contractor (in Services) is rescinded, the failed contractor shall "
  },
  {
-  "ci": 600,
+  "ci": 608,
   "qi": 2538,
   "id": "TG2_Q3103",
   "why": "duplicate-options",
   "q": "IR Accounts code part two starts with chapter no... A) XXI B) XXII C) XX D) XXII"
  },
  {
-  "ci": 600,
+  "ci": 608,
   "qi": 5199,
   "id": "TG2_Q6448",
   "why": "duplicate-options",
   "q": "NTKM stands for _________________________"
  },
  {
-  "ci": 601,
+  "ci": 609,
   "qi": 3482,
   "id": "TG3_Q4514",
   "why": "duplicate-options",

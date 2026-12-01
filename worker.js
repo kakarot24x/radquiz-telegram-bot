@@ -849,7 +849,7 @@ long-press the box and tap <b>Paste</b> again.</p>
 ▶ Start the Bot</button></form>`;
   }
   return `<h2>✅ RADEQuiz Bot is Running</h2>
-<p>Bot: <b>@${cfg.username || "RADEQuiz"}</b> · Build <b>2026-11-09 v43</b></p>
+<p>Bot: <b>@${cfg.username || "RADEQuiz"}</b> · Build <b>2026-12-01 v44</b></p>
 <p>Now open your Telegram group <b>RADEQuiz</b> and type <b>/quiz</b> —
 choose a topic, the number of questions and the timer, and the quiz starts.
 Everything is controlled from Telegram itself.</p>
@@ -2543,7 +2543,7 @@ export class QuizRoom {
       const counts = flow.dm ? (flow.targetState?.askedCounts || {})
         : (await this.state.storage.get("askedCounts")) || {};
       const rows = this.chaptersKeyboard(index, flow, counts);
-      if ((s.chapters || []).includes(599)) {
+      if ((s.chapters || []).includes(607)) {
         rows.unshift([this.btn("📅 Day-wise — Month → Day (original day quizzes)", "dw:open")]);
       }
       await this.edit(chatId, mid, `${s.icon || "📚"} ${s.name} — now choose a Topic:`,

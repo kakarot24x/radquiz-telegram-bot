@@ -100,7 +100,7 @@ def main():
                  if len(set(nrm(x[2]) for x in v)) > 1}
     stats["conflict_groups"] = len(conflicts)
     stats["index_total"] = index.get("total", 0) + sum(
-        index["chapter_counts"][ci] for ci in (599, 600, 601, 602)
+        index["chapter_counts"][ci] for ci in (607, 608, 609, 610)
         if len(index["chapter_counts"]) > ci)
 
     # drift: main bank vs app asset
@@ -117,7 +117,7 @@ def main():
                     or str(b["options"]) != str(a["options"])):
                 drift.append(f"ch{ci}#{qi}")
     # drift: telegram chapters vs sources (answers; q may be strip-cleaned)
-    for ci, g in ((599, 1), (600, 2), (601, 3), (602, 4)):
+    for ci, g in ((607, 1), (608, 2), (609, 3), (610, 4)):
         data = json.load(open(os.path.join(SRC, f"telegram_g{g}.json")))
         mine = items_by_ci.get(ci, [])
         if len(mine) != len(data["questions"]):
